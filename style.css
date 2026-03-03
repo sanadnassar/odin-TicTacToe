@@ -1,0 +1,27 @@
+.grid-holder {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.title {
+    font-family: sans-serif;
+    font-size: 50px;
+}
+
+#reset {
+    margin-bottom: 10px;
+    margin-top: -10px;
+}
+
+.grid {
+    width: 500px;
+    height: 500px;
+    display: grid;
+    grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+}
+
+#status-message {
+    margin-bottom: 50px;
+    font-size: 60px;
+}
